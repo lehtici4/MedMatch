@@ -1,5 +1,7 @@
 # MedMatch
 
+> 🇺🇸 **In English:** a medical appointment scheduling system built as a cybersecurity course project at PUCPR (Brazil). It uses microservices (auth, doctors, schedule, recovery and an API gateway) in FastAPI with JWT authentication, PostgreSQL, Docker and Kubernetes. A GitHub Actions pipeline on a self-hosted runner runs unit tests, SCA with Safety and SAST with Semgrep, builds and pushes the Docker images, and deploys to Kubernetes with secrets injected from GitHub Secrets. The documentation below is in Portuguese.
+
 Sistema web de agendamento de consultas médicas desenvolvido como projeto acadêmico de Cibersegurança.
 
 O objetivo do MedMatch é centralizar o fluxo de cadastro, autenticação, listagem de médicos, visualização de horários, agendamento e cancelamento de consultas, utilizando uma arquitetura baseada em microsserviços, containers Docker e deploy em Kubernetes.
